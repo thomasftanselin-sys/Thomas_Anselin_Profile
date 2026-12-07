@@ -48,5 +48,5 @@ Captured and analyzed network traffic to investigate communications and identify
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: [[your-linkedin](https://www.linkedin.com/in/thomas-anselin-9222b1246/)](https://www.linkedin.com/in/your-linkedin)
+- 💼 LinkedIn: https://www.linkedin.com/in/thomas-anselin-9222b1246
 - ✉️ Email: thomas.ft.anselin@gmail.com
