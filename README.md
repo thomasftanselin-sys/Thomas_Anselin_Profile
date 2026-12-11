@@ -15,7 +15,7 @@ Audited and hardened Linux systems to reduce attack surface and improve security
 - Configured monitoring practices to identify potential system and security issues
 
 **Tools:** `Linux` `Bash` `CLI`
-**Repo:** [(https://github.com/thomasftanselin-sys/Projects/tree/main/projects/linux-system-hardening)](#) <!-- replace # with your repo link -->
+**Repo:** [[View project]([#](https://github.com/thomasftanselin-sys/Projects/tree/main/projects/linux-system-hardening))](#) <!-- replace # with your repo link -->
 
 ### 📊 Splunk Security Monitoring Project
 Analyzed server logs to detect, investigate, and document suspicious activity.
