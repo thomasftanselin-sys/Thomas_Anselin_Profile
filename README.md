@@ -1,52 +1,20 @@
-# Hi, I'm Tommy 👋
+<h1 align="center">Hi 👋, I'm Thomas Anselin</h1>
+<h3 align="center">Entry-level Security Associate</h3>
 
-**Cybersecurity professional** focused on system hardening, security monitoring, and network analysis.
+- 🔭 I’m currently working on **SOC Skills**
 
-I enjoy finding out what's really happening inside systems and networks, then making them harder to break.
+- 👯 I’m looking to collaborate on **CTFs**
 
----
+- 👨‍💻 All of my projects are available at [Projects](Projects)
 
-## 🛠️ Technical Projects
+- 📫 How to reach me **thomas.ft.anselin@gmail.com**
 
-### 🐧 Linux System Hardening Project
-Audited and hardened Linux systems to reduce attack surface and improve security posture.
-- Implemented access controls, password policies, file permissions, and security configurations
-- Used Linux command-line tools and system administration techniques to troubleshoot and manage system environments
-- Configured monitoring practices to identify potential system and security issues
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/thomas-anselin-9222b1246/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/thomas-anselin-9222b1246/" height="30" width="40" /></a>
+</p>
 
-**Tools:** `Linux` `Bash` `CLI`
-**Repo:** [View project](https://github.com/thomasftanselin-sys/Projects/tree/main/projects/linux-system-hardening) <!-- replace # with your repo link -->
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
-### 📊 Splunk Security Monitoring Project
-Analyzed server logs to detect, investigate, and document suspicious activity.
-- Created searches, reports, alerts, and dashboards to monitor system events and surface technical and security issues
-- Collaborated with a team to investigate events and improve visibility into system activity
-
-**Tools:** `Splunk` `SPL` `Log Analysis`
-**Repo:** [View project](#) <!-- replace # with your repo link -->
-
-### 🌐 Network Analysis Project
-Captured and analyzed network traffic to investigate communications and identify suspicious behavior.
-- Analyzed protocols including TCP/IP, DNS, DHCP, HTTP, FTP, ARP, and Kerberos
-- Applied packet-analysis filters to investigate connection issues and suspicious activity
-
-**Tools:** `Wireshark` `TCP/IP` `Packet Analysis`
-**Repo:** [View project](#) <!-- replace # with your repo link -->
-
----
-
-## 🧰 Skills & Tools
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-**Focus areas:** System hardening · Log analysis · SIEM monitoring · Network traffic analysis · Incident investigation
-
----
-
-## 📫 Let's Connect
-
-- 💼 LinkedIn: https://www.linkedin.com/in/thomas-anselin-9222b1246
-- ✉️ Email: thomas.ft.anselin@gmail.com
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=thomasftanselin-sys&show_icons=true&locale=en&layout=compact" alt="thomasftanselin-sys" /></p>
