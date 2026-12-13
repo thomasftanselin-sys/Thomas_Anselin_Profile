@@ -5,7 +5,7 @@
 
 - 👯 I’m looking to collaborate on **CTFs**
 
-- 👨‍💻 All of my projects are available at [Projects]([Projects](https://github.com/thomasftanselin-sys/Projects))
+- 👨‍💻 All of my projects are available at [Projects]((https://github.com/thomasftanselin-sys/Projects))
 
 - 📫 How to reach me **thomas.ft.anselin@gmail.com**
 
